@@ -1,0 +1,20 @@
+.screen {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e4e4e4;
+}
+
+.screen .box {
+    width: 1400px;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    box-shadow: 0 0 3px #0003;
+    border-radius: 5px;
+}
